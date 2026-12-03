@@ -1,0 +1,8 @@
+torch>=2.4
+transformers>=5.25,<6
+trl==1.19.0
+peft==0.22.0
+datasets>=4.0
+accelerate>=1.4
+# Only needed for --load-4bit on an NVIDIA GPU:
+# bitsandbytes
